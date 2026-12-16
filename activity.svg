@@ -3,10 +3,12 @@
 <style>
 text{font-family:Verdana,Arial,sans-serif;fill:#e7defb;font-size:17px}
 .num{font:bold 36px monospace;fill:white}
-@keyframes scan{from{transform:translateX(0)}to{transform:translateX(936px)}}
+@keyframes scan{0.0000%{transform:translate(0px,60px)}7.3462%{transform:translate(18px,168px)}14.6923%{transform:translate(36px,132px)}67.8077%{transform:translate(666px,132px)}94.0000%{transform:translate(936px,114px)}100.0000%{transform:translate(936px,168px)}}
+@keyframes collect{0%,100%{opacity:0}0.4%{opacity:1}1.1%{opacity:0}}
 @keyframes bounce{50%{transform:translateY(-6px)}}
 @media (prefers-reduced-motion:no-preference){
-.runner{animation:scan 18s steps(52) infinite alternate}
+.runner{animation:scan 24s linear infinite}
+.spark{animation:collect 24s linear infinite}
 .sprite{animation:bounce .8s steps(3) infinite alternate}}
 </style>
 <rect x="0" y="0" width="256" height="108" rx="14" fill="#19122f"/>
@@ -31,8 +33,8 @@ text{font-family:Verdana,Arial,sans-serif;fill:#e7defb;font-size:17px}
 <rect x="740.0" y="30" width="22" height="4" rx="0" fill="#fa94cf"/>
 <rect x="744.0" y="34" width="14" height="4" rx="0" fill="#fa94cf"/>
 <rect x="748.0" y="38" width="6" height="4" rx="0" fill="#fa94cf"/>
-<text x="558" y="51" class="num">9</text>
-<text x="558" y="83" class="">Peak daily count</text>
+<text x="558" y="51" class="num">1</text>
+<text x="558" y="83" class="">Longest streak (days)</text>
 <rect x="804" y="0" width="256" height="108" rx="14" fill="#19122f"/>
 <rect x="1016.0" y="22" width="6" height="4" rx="0" fill="#ffc574"/>
 <rect x="1012.0" y="26" width="14" height="4" rx="0" fill="#ffc574"/>
@@ -434,7 +436,11 @@ text{font-family:Verdana,Arial,sans-serif;fill:#e7defb;font-size:17px}
 <text x="905" y="383" class="">6</text>
 <rect x="941" y="371" width="12" height="12" rx="2" fill="#60f1de"/>
 <text x="957" y="383" class="">9+</text>
-<g transform="translate(63 167)"><g class="runner"><rect x="17" y="65" width="2" height="130" fill="#efe3ff" opacity=".22"/><g class="sprite">
+<path class="spark" opacity="0" fill="#fff4af" style="animation-delay:1.763s" transform="translate(99 331)" d="M-2 -9h4v7h7v4H2v7h-4V2h-7v-4h7z"/>
+<path class="spark" opacity="0" fill="#fff4af" style="animation-delay:3.526s" transform="translate(117 295)" d="M-2 -9h4v7h7v4H2v7h-4V2h-7v-4h7z"/>
+<path class="spark" opacity="0" fill="#fff4af" style="animation-delay:16.274s" transform="translate(747 295)" d="M-2 -9h4v7h7v4H2v7h-4V2h-7v-4h7z"/>
+<path class="spark" opacity="0" fill="#fff4af" style="animation-delay:22.560s" transform="translate(1017 277)" d="M-2 -9h4v7h7v4H2v7h-4V2h-7v-4h7z"/>
+<g transform="translate(63 169)"><g class="runner"><g transform="translate(6 0) scale(.75)"><g class="sprite">
 <rect x="16" y="0" width="4" height="4" rx="0" fill="#f078ff"/>
 <rect x="20" y="0" width="4" height="4" rx="0" fill="#f078ff"/>
 <rect x="24" y="0" width="4" height="4" rx="0" fill="#f078ff"/>
@@ -480,4 +486,4 @@ text{font-family:Verdana,Arial,sans-serif;fill:#e7defb;font-size:17px}
 <rect x="4" y="28" width="4" height="4" rx="0" fill="#9238f7"/>
 <rect x="12" y="28" width="4" height="4" rx="0" fill="#9238f7"/>
 <rect x="20" y="28" width="4" height="4" rx="0" fill="#9238f7"/>
-</g></g></g></svg>
+</g></g></g></g></svg>
