@@ -15,7 +15,7 @@ text{font-family:Verdana,Arial,sans-serif;fill:#e7defb;font-size:17px}
 <rect x="204.0" y="30" width="22" height="4" rx="0" fill="#b689ff"/>
 <rect x="208.0" y="34" width="14" height="4" rx="0" fill="#b689ff"/>
 <rect x="212.0" y="38" width="6" height="4" rx="0" fill="#b689ff"/>
-<text x="22" y="51" class="num">35</text>
+<text x="22" y="51" class="num">31</text>
 <text x="22" y="83" class="">Contributions</text>
 <rect x="268" y="0" width="256" height="108" rx="14" fill="#19122f"/>
 <rect x="480.0" y="22" width="6" height="4" rx="0" fill="#55e5df"/>
@@ -23,7 +23,7 @@ text{font-family:Verdana,Arial,sans-serif;fill:#e7defb;font-size:17px}
 <rect x="472.0" y="30" width="22" height="4" rx="0" fill="#55e5df"/>
 <rect x="476.0" y="34" width="14" height="4" rx="0" fill="#55e5df"/>
 <rect x="480.0" y="38" width="6" height="4" rx="0" fill="#55e5df"/>
-<text x="290" y="51" class="num">5</text>
+<text x="290" y="51" class="num">4</text>
 <text x="290" y="83" class="">Active days</text>
 <rect x="536" y="0" width="256" height="108" rx="14" fill="#19122f"/>
 <rect x="748.0" y="22" width="6" height="4" rx="0" fill="#fa94cf"/>
@@ -43,7 +43,8 @@ text{font-family:Verdana,Arial,sans-serif;fill:#e7defb;font-size:17px}
 <text x="826" y="83" class="">Public repos</text>
 <rect x="0" y="120" width="1060" height="276" rx="14" fill="#140e26"/>
 <text x="26" y="155" class="">LAST 365 DAYS</text>
-<text x="758" y="155" class="">18 Dec 2025  –  17 Dec 2026</text>
+<text x="758" y="155" class="">17 Dec 2025  –  16 Dec 2026</text>
+<rect x="74" y="290" width="15" height="15" rx="3" fill="#302449"/>
 <rect x="74" y="308" width="15" height="15" rx="3" fill="#302449"/>
 <rect x="74" y="326" width="15" height="15" rx="3" fill="#302449"/>
 <rect x="74" y="344" width="15" height="15" rx="3" fill="#302449"/>
@@ -419,8 +420,7 @@ text{font-family:Verdana,Arial,sans-serif;fill:#e7defb;font-size:17px}
 <rect x="1010" y="236" width="15" height="15" rx="3" fill="#302449"/>
 <rect x="1010" y="254" width="15" height="15" rx="3" fill="#302449"/>
 <rect x="1010" y="272" width="15" height="15" rx="3" fill="#302449"/>
-<rect x="1010" y="290" width="15" height="15" rx="3" fill="#955cde"/>
-<rect x="1010" y="308" width="15" height="15" rx="3" fill="#955cde"/>
+<rect x="1010" y="290" width="15" height="15" rx="3" fill="#cb8aff"/>
 <text x="21" y="267" class="">Mon</text>
 <text x="21" y="303" class="">Wed</text>
 <text x="21" y="339" class="">Fri</text>
