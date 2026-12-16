@@ -9,18 +9,14 @@ I write Python to study markets and build tools for working with AI agents.
 
 When I review a chart, I ask myself, *“Would this setup still look convincing if I hid the next candle?”*
 
-### Featured projects
+### Voidling’s wardrobe
+
+Pick an outfit to explore the project behind it.
 
 <table>
 <tr>
-<td width="24%"><a href="https://github.com/Zixuan-Ding/panda-price-action"><img src="./art/panda.svg" width="180" alt="Panda Price Action"></a></td>
-<td><strong><a href="https://github.com/Zixuan-Ding/panda-price-action">Panda Price Action</a></strong><br>
-Review a chart one candle at a time. A Chinese-language Codex skill with four offline Python tools for checking what you could have known at each step.</td>
-</tr>
-<tr>
-<td width="24%"><a href="https://github.com/Zixuan-Ding/codex-smart-delegation"><img src="./art/agents.svg" width="180" alt="Codex Smart Delegation"></a></td>
-<td><strong><a href="https://github.com/Zixuan-Ding/codex-smart-delegation">Codex Smart Delegation</a></strong><br>
-My prompt for deciding when to bring in another agent, how to divide the work, and how much reasoning each task needs.</td>
+<td width="50%" valign="top"><a href="https://github.com/Zixuan-Ding/panda-price-action"><img src="./art/panda-price-action.svg" width="100%" alt="Voidling as chart researcher"></a><br><strong><a href="https://github.com/Zixuan-Ding/panda-price-action">Panda Price Action</a></strong><br>Review a chart one candle at a time with four offline Python tools and a Chinese-language Codex skill.</td>
+<td width="50%" valign="top"><a href="https://github.com/Zixuan-Ding/codex-smart-delegation"><img src="./art/codex-smart-delegation.svg" width="100%" alt="Voidling as agent coordinator"></a><br><strong><a href="https://github.com/Zixuan-Ding/codex-smart-delegation">Codex Smart Delegation</a></strong><br>Give Codex a prompt for deciding when to delegate, how to split the work and how to verify the result.</td>
 </tr>
 </table>
 
