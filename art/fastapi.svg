@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="160" viewBox="531 12 170 160">
+<rect x="533" y="15" width="166" height="154" rx="8" fill="#372553"/>
+<rect x="536" y="18" width="160" height="148" rx="6" fill="#211737"/>
+<rect x="552" y="154" width="128" height="4" rx="0" fill="#52efcd"/>
+<text x="544" y="40" font-family="monospace" font-size="16" fill="#52efcd">04</text>
+<rect x="619" y="32" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="625" y="32" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="613" y="38" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="619" y="38" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="625" y="38" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="607" y="44" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="613" y="44" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="619" y="44" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="601" y="50" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="607" y="50" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="613" y="50" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="619" y="50" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="595" y="56" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="601" y="56" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="607" y="56" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="613" y="56" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="589" y="62" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="595" y="62" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="601" y="62" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="607" y="62" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="613" y="62" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="619" y="62" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="625" y="62" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="631" y="62" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="637" y="62" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="607" y="68" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="613" y="68" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="619" y="68" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="625" y="68" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="631" y="68" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="607" y="74" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="613" y="74" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="619" y="74" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="625" y="74" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="601" y="80" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="607" y="80" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="613" y="80" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="619" y="80" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="601" y="86" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="607" y="86" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="613" y="86" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="595" y="92" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="601" y="92" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="607" y="92" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="595" y="98" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="601" y="98" width="6" height="6" rx="0" fill="#52efcd"/>
+<rect x="589" y="104" width="6" height="6" rx="0" fill="#52efcd"/>
+<text x="616" y="140" font-family="Verdana, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#f3eaff">FastAPI</text>
+</svg>

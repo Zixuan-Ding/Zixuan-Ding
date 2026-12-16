@@ -1,30 +1,45 @@
-![Voidling — a purple pixel ghost under a starry sky](./voidling.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./art/sky-night.svg">
+  <img src="./art/sky-day.svg" width="100%" alt="Voidling floating over a pixel mountain range">
+</picture>
 
-## Hi, I’m Voidling.
+<img src="./art/hello.svg" width="370" alt="Hello, guys! I’m Voidling.">
 
-I build Python tools for market research and experiment with how AI agents work together.
+I write Python to study markets and build tools for working with AI agents.
 
-When I review a chart, I keep asking myself, *“What did I know before the next candle closed?”*
+When I review a chart, I ask myself, *“Would this setup still look convincing if I hid the next candle?”*
 
-### Selected projects
+### Featured projects
 
 <table>
 <tr>
-<td width="21%" align="center"><a href="https://github.com/Zixuan-Ding/panda-price-action"><img src="./art/market.svg" width="140" alt="Pixel candlestick chart"></a></td>
-<td><a href="https://github.com/Zixuan-Ding/panda-price-action"><strong>Panda Price Action</strong></a> · Python<br>
-A Chinese-language Codex skill for reviewing charts one candle at a time. Four offline tools help separate what’s visible on the chart from what still needs testing.</td>
+<td width="24%"><a href="https://github.com/Zixuan-Ding/panda-price-action"><img src="./art/panda.svg" width="180" alt="Panda Price Action"></a></td>
+<td><strong><a href="https://github.com/Zixuan-Ding/panda-price-action">Panda Price Action</a></strong><br>
+Review a chart one candle at a time. A Chinese-language Codex skill with four offline Python tools for checking what you could have known at each step.</td>
 </tr>
 <tr>
-<td align="center"><a href="https://github.com/Zixuan-Ding/codex-smart-delegation"><img src="./art/ghost.svg" width="140" alt="Pixel ghost"></a></td>
-<td><a href="https://github.com/Zixuan-Ding/codex-smart-delegation"><strong>Codex Smart Delegation</strong></a> · Prompt<br>
-The prompt I use to help Codex decide when to bring in another agent, how to split the task, and how much reasoning each part needs.</td>
+<td width="24%"><a href="https://github.com/Zixuan-Ding/codex-smart-delegation"><img src="./art/agents.svg" width="180" alt="Codex Smart Delegation"></a></td>
+<td><strong><a href="https://github.com/Zixuan-Ding/codex-smart-delegation">Codex Smart Delegation</a></strong><br>
+My prompt for deciding when to bring in another agent, how to divide the work, and how much reasoning each task needs.</td>
 </tr>
 </table>
 
 ### Skill inventory
 
-![Six pixel slots for Python, pandas, NumPy, FastAPI, Pydantic and pytest](./art/skills.svg)
+<p align="center">
+<a href="https://docs.python.org/3/"><img src="./art/python.svg" width="102" alt="Python"></a>
+<a href="https://pandas.pydata.org/docs/"><img src="./art/pandas.svg" width="102" alt="pandas"></a>
+<a href="https://numpy.org/doc/"><img src="./art/numpy.svg" width="102" alt="NumPy"></a>
+<a href="https://fastapi.tiangolo.com/"><img src="./art/fastapi.svg" width="102" alt="FastAPI"></a>
+<a href="https://docs.pydantic.dev/"><img src="./art/pydantic.svg" width="102" alt="Pydantic"></a>
+<a href="https://docs.pytest.org/"><img src="./art/pytest.svg" width="102" alt="pytest"></a>
+</p>
 
-### GitHub activity
+### Player stats
 
-![Rolling 365-day contribution calendar, active days, best day and public repository count](https://raw.githubusercontent.com/Zixuan-Ding/Zixuan-Ding/profile-stats/activity.svg)
+![Contributions, active days, longest streak and public repos above a 365-day activity map](https://raw.githubusercontent.com/Zixuan-Ding/Zixuan-Ding/profile-stats/activity.svg)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./art/camp-night.svg">
+  <img src="./art/camp-day.svg" width="100%" alt="Voidling by a campfire. See you next time.">
+</picture>

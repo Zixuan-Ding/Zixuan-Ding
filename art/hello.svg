@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="80" viewBox="0 0 780 80">
+<title>Hello, guys! I’m Voidling.</title>
+<style>
+@keyframes type{from{width:0}to{width:745px}}
+@keyframes cursor{50%{opacity:0}}
+@media(prefers-reduced-motion:no-preference){.reveal{animation:type 1.9s steps(26) both}.caret{animation:cursor 1s step-end infinite}}
+</style>
+<clipPath id="letters"><rect class="reveal" width="745" height="80"/></clipPath>
+<text x="4" y="58" fill="#a573f7" font-family="monospace" font-size="46" font-weight="bold" clip-path="url(#letters)">Hello, guys! I’m Voidling.</text>
+<path class="caret" fill="#a573f7" d="M735 59h28v6h-28z"/>
+</svg>
