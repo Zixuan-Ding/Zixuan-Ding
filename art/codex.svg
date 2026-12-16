@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="160" viewBox="0 0 170 160">
+<title>Codex</title>
+<rect x="2" y="3" width="166" height="154" rx="8" fill="#372553"/>
+<rect x="5" y="6" width="160" height="148" rx="6" fill="#211737"/>
+<path fill="#63ebda" d="M21 142h128v4H21z"/>
+<text x="13" y="28" font-family="monospace" font-size="16" fill="#63ebda">02</text>
+<path fill="#63ebda" d="M52 16h6v6h-6zM58 16h6v6h-6zM64 16h6v6h-6zM70 16h6v6h-6zM76 16h6v6h-6zM82 16h6v6h-6zM88 16h6v6h-6zM94 16h6v6h-6zM100 16h6v6h-6zM106 16h6v6h-6zM112 16h6v6h-6zM46 22h6v6h-6zM118 22h6v6h-6zM46 28h6v6h-6zM118 28h6v6h-6zM46 34h6v6h-6zM52 34h6v6h-6zM58 34h6v6h-6zM64 34h6v6h-6zM70 34h6v6h-6zM76 34h6v6h-6zM82 34h6v6h-6zM88 34h6v6h-6zM94 34h6v6h-6zM100 34h6v6h-6zM106 34h6v6h-6zM112 34h6v6h-6zM118 34h6v6h-6zM46 40h6v6h-6zM118 40h6v6h-6zM46 46h6v6h-6zM118 46h6v6h-6zM46 52h6v6h-6zM118 52h6v6h-6zM46 58h6v6h-6zM118 58h6v6h-6zM46 64h6v6h-6zM88 64h6v6h-6zM94 64h6v6h-6zM100 64h6v6h-6zM118 64h6v6h-6zM46 70h6v6h-6zM118 70h6v6h-6zM46 76h6v6h-6zM118 76h6v6h-6zM52 82h6v6h-6zM58 82h6v6h-6zM64 82h6v6h-6zM70 82h6v6h-6zM76 82h6v6h-6zM82 82h6v6h-6zM88 82h6v6h-6zM94 82h6v6h-6zM100 82h6v6h-6zM106 82h6v6h-6zM112 82h6v6h-6z"/>
+<path fill="#f6eaff" d="M58 28h6v6h-6zM70 28h6v6h-6zM82 28h6v6h-6zM64 46h6v6h-6zM70 52h6v6h-6zM76 58h6v6h-6zM70 64h6v6h-6zM64 70h6v6h-6z"/>
+<text x="85" y="125" font-family="Verdana,Arial,sans-serif" font-weight="bold" font-size="21" text-anchor="middle" fill="#f3eaff">Codex</text>
+</svg>

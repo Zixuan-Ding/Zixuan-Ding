@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="160" viewBox="0 0 170 160">
+<title>Price Action</title>
+<rect x="2" y="3" width="166" height="154" rx="8" fill="#372553"/>
+<rect x="5" y="6" width="160" height="148" rx="6" fill="#211737"/>
+<path fill="#5af1bc" d="M21 142h128v4H21z"/>
+<text x="13" y="28" font-family="monospace" font-size="16" fill="#5af1bc">05</text>
+<path fill="#5af1bc" d="M106 16h6v6h-6zM100 22h6v6h-6zM106 22h6v6h-6zM112 22h6v6h-6zM100 28h6v6h-6zM106 28h6v6h-6zM112 28h6v6h-6zM100 34h6v6h-6zM106 34h6v6h-6zM112 34h6v6h-6zM64 40h6v6h-6zM100 40h6v6h-6zM106 40h6v6h-6zM112 40h6v6h-6zM58 46h6v6h-6zM64 46h6v6h-6zM70 46h6v6h-6zM106 46h6v6h-6zM58 52h6v6h-6zM64 52h6v6h-6zM70 52h6v6h-6zM106 52h6v6h-6zM58 58h6v6h-6zM64 58h6v6h-6zM70 58h6v6h-6zM58 64h6v6h-6zM64 64h6v6h-6zM70 64h6v6h-6zM58 70h6v6h-6zM64 70h6v6h-6zM70 70h6v6h-6zM64 76h6v6h-6zM64 82h6v6h-6z"/>
+<path fill="#ff7799" d="M88 34h6v6h-6zM88 40h6v6h-6zM82 46h6v6h-6zM88 46h6v6h-6zM94 46h6v6h-6zM82 52h6v6h-6zM88 52h6v6h-6zM94 52h6v6h-6zM82 58h6v6h-6zM88 58h6v6h-6zM94 58h6v6h-6zM82 64h6v6h-6zM88 64h6v6h-6zM94 64h6v6h-6zM88 70h6v6h-6zM88 76h6v6h-6z"/>
+<text x="85" y="125" font-family="Verdana,Arial,sans-serif" font-weight="bold" font-size="21" text-anchor="middle" fill="#f3eaff">Price Action</text>
+</svg>

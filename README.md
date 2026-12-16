@@ -5,7 +5,7 @@
 
 <img src="./art/hello.svg" width="370" alt="Hello, guys! I’m Voidling.">
 
-I write Python to study markets and build tools for working with AI agents.
+I use Codex to build Python tools for market research. I’m also exploring how AI agents can work together.
 
 When I review a chart, I ask myself, *“Would this setup still look convincing if I hid the next candle?”*
 
@@ -20,15 +20,15 @@ Pick an outfit to explore the project behind it.
 </tr>
 </table>
 
-### Skill inventory
+### Tools & interests
 
 <p align="center">
 <a href="https://docs.python.org/3/"><img src="./art/python.svg" width="102" alt="Python"></a>
-<a href="https://pandas.pydata.org/docs/"><img src="./art/pandas.svg" width="102" alt="pandas"></a>
-<a href="https://numpy.org/doc/"><img src="./art/numpy.svg" width="102" alt="NumPy"></a>
-<a href="https://fastapi.tiangolo.com/"><img src="./art/fastapi.svg" width="102" alt="FastAPI"></a>
-<a href="https://docs.pydantic.dev/"><img src="./art/pydantic.svg" width="102" alt="Pydantic"></a>
-<a href="https://docs.pytest.org/"><img src="./art/pytest.svg" width="102" alt="pytest"></a>
+<a href="https://developers.openai.com/codex/"><img src="./art/codex.svg" width="102" alt="Codex"></a>
+<a href="https://github.com/Zixuan-Ding?tab=repositories"><img src="./art/github.svg" width="102" alt="GitHub"></a>
+<a href="https://en.wikipedia.org/wiki/Quantitative_analysis_(finance)"><img src="./art/quant.svg" width="102" alt="Quantitative Trading"></a>
+<a href="https://github.com/Zixuan-Ding/panda-price-action"><img src="./art/price-action.svg" width="102" alt="Price Action"></a>
+<a href="https://github.com/Zixuan-Ding/codex-smart-delegation"><img src="./art/ai-agents.svg" width="102" alt="AI Agents"></a>
 </p>
 
 ### Player stats
