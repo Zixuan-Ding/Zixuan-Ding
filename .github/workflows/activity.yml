@@ -1,0 +1,31 @@
+name: Refresh profile activity
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 15 * * *'
+permissions:
+  contents: write
+concurrency: profile-activity
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: Draw the activity card
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/activity.py
+      - name: Publish only the generated SVG
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          mv activity.svg "$RUNNER_TEMP/activity.svg"
+          git fetch origin refs/heads/profile-stats
+          git switch --detach FETCH_HEAD
+          cp "$RUNNER_TEMP/activity.svg" activity.svg
+          git add activity.svg
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh public GitHub activity'
+            git push origin HEAD:refs/heads/profile-stats
+          fi

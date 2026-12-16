@@ -1,36 +1,30 @@
 ![Voidling — a purple pixel ghost under a starry sky](./voidling.svg)
 
-## Hey, I’m Zixuan 👋
+## Hi, I’m Voidling.
 
-I go by **Voidling**. I write Python to study markets and build tools that make the research easier.
+I build Python tools for market research and experiment with how AI agents work together.
 
-When a backtest looks too good, I ask myself, *“Could I have made that trade with the data I had that day?”*
+When I review a chart, I keep asking myself, *“What did I know before the next candle closed?”*
 
-### On my workbench
+### Selected projects
 
 <table>
 <tr>
-<td width="22%" align="center"><img src="./art/market.svg" width="140" alt="Pixel candlestick chart"></td>
-<td><strong>Backtesting trading ideas</strong><br>
-I turn patterns I spot on a chart into rules I can test. Then I try them on a different stretch of market data to see what holds up.</td>
+<td width="21%" align="center"><a href="https://github.com/Zixuan-Ding/panda-price-action"><img src="./art/market.svg" width="140" alt="Pixel candlestick chart"></a></td>
+<td><a href="https://github.com/Zixuan-Ding/panda-price-action"><strong>Panda Price Action</strong></a> · Python<br>
+A Chinese-language Codex skill for reviewing charts one candle at a time. Four offline tools help separate what’s visible on the chart from what still needs testing.</td>
 </tr>
 <tr>
-<td align="center"><img src="./art/ghost.svg" width="140" alt="Voidling in a violet hood"></td>
-<td><strong>AI research assistants</strong><br>
-I’m exploring how much of a research note an agent can draft while keeping each claim easy to check against its source.</td>
-</tr>
-<tr>
-<td align="center"><img src="./art/desk.svg" width="140" alt="Pixel dashboard"></td>
-<td><strong>Dashboards &amp; alerts</strong><br>
-I build dashboards to see what changed since the last run and set alerts for the things that can’t wait.</td>
+<td align="center"><a href="https://github.com/Zixuan-Ding/codex-smart-delegation"><img src="./art/ghost.svg" width="140" alt="Pixel ghost"></a></td>
+<td><a href="https://github.com/Zixuan-Ding/codex-smart-delegation"><strong>Codex Smart Delegation</strong></a> · Prompt<br>
+The prompt I use to help Codex decide when to bring in another agent, how to split the task, and how much reasoning each part needs.</td>
 </tr>
 </table>
 
-### Tools I use
+### Skill inventory
 
-**Data** &nbsp; `Python` `pandas` `NumPy` &emsp; **APIs** &nbsp; `FastAPI` `Pydantic` &emsp; **Tests** &nbsp; `pytest`
+![Six pixel slots for Python, pandas, NumPy, FastAPI, Pydantic and pytest](./art/skills.svg)
 
-### Open-source bookmarks
+### GitHub activity
 
-- [QuantDinger](https://github.com/OpenByteInc/QuantDinger) · How a Python strategy moves from a backtest to paper trading.
-- [ValueCell](https://github.com/ValueCell-ai/valuecell) · How multiple agents divide up financial research.
+![Rolling 365-day contribution calendar, active days, best day and public repository count](https://raw.githubusercontent.com/Zixuan-Ding/Zixuan-Ding/profile-stats/activity.svg)
