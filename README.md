@@ -15,7 +15,7 @@ Pick an outfit to explore the project behind it.
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/Zixuan-Ding/panda-price-action"><img src="./art/panda-price-action.svg" width="100%" alt="Voidling as chart researcher"></a><br><strong><a href="https://github.com/Zixuan-Ding/panda-price-action">Panda Price Action</a></strong><br>Review a chart one candle at a time with four offline Python tools and a Chinese-language Codex skill.</td>
+<td width="50%" valign="top"><a href="https://github.com/Zixuan-Ding/panda-price-action"><img src="./art/panda-price-action.svg" width="100%" alt="Voidling as chart researcher"></a><br><strong><a href="https://github.com/Zixuan-Ding/panda-price-action">Panda Price Action</a></strong><br>Compare chart setups one candle at a time. This Chinese-language Codex skill includes five offline tools to check the evidence and calculate risk.</td>
 <td width="50%" valign="top"><a href="https://github.com/Zixuan-Ding/codex-smart-delegation"><img src="./art/codex-smart-delegation.svg" width="100%" alt="Voidling as agent coordinator"></a><br><strong><a href="https://github.com/Zixuan-Ding/codex-smart-delegation">Codex Smart Delegation</a></strong><br>Give Codex a prompt for deciding when to delegate, how to split the work and how to verify the result.</td>
 </tr>
 </table>
