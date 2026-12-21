@@ -3,7 +3,7 @@
 <style>
 text{font-family:Verdana,Arial,sans-serif;fill:#e7defb;font-size:17px}
 .num{font:bold 36px monospace;fill:white}
-@keyframes scan{0.0000%{transform:translate(0px,60px)}52.7473%{transform:translate(648px,132px)}77.2253%{transform:translate(918px,114px)}81.5110%{transform:translate(918px,132px)}85.7967%{transform:translate(918px,150px)}90.0824%{transform:translate(918px,168px)}95.7143%{transform:translate(936px,60px)}100.0000%{transform:translate(936px,168px)}}
+@keyframes scan{0.0000%{transform:translate(0px,60px)}52.2115%{transform:translate(648px,132px)}76.1538%{transform:translate(918px,114px)}79.9038%{transform:translate(918px,132px)}83.6538%{transform:translate(918px,150px)}87.4038%{transform:translate(918px,168px)}92.5000%{transform:translate(936px,60px)}96.2500%{transform:translate(936px,78px)}100.0000%{transform:translate(936px,168px)}}
 @keyframes collect{0%,100%{opacity:0}0.4%{opacity:1}1.1%{opacity:0}}
 @keyframes bounce{50%{transform:translateY(-6px)}}
 @media (prefers-reduced-motion:no-preference){
@@ -17,7 +17,7 @@ text{font-family:Verdana,Arial,sans-serif;fill:#e7defb;font-size:17px}
 <rect x="204.0" y="30" width="22" height="4" rx="0" fill="#b689ff"/>
 <rect x="208.0" y="34" width="14" height="4" rx="0" fill="#b689ff"/>
 <rect x="212.0" y="38" width="6" height="4" rx="0" fill="#b689ff"/>
-<text x="22" y="51" class="num">45</text>
+<text x="22" y="51" class="num">48</text>
 <text x="22" y="83" class="">Contributions</text>
 <rect x="268" y="0" width="256" height="108" rx="14" fill="#19122f"/>
 <rect x="480.0" y="22" width="6" height="4" rx="0" fill="#55e5df"/>
@@ -25,7 +25,7 @@ text{font-family:Verdana,Arial,sans-serif;fill:#e7defb;font-size:17px}
 <rect x="472.0" y="30" width="22" height="4" rx="0" fill="#55e5df"/>
 <rect x="476.0" y="34" width="14" height="4" rx="0" fill="#55e5df"/>
 <rect x="480.0" y="38" width="6" height="4" rx="0" fill="#55e5df"/>
-<text x="290" y="51" class="num">6</text>
+<text x="290" y="51" class="num">7</text>
 <text x="290" y="83" class="">Active days</text>
 <rect x="536" y="0" width="256" height="108" rx="14" fill="#19122f"/>
 <rect x="748.0" y="22" width="6" height="4" rx="0" fill="#fa94cf"/>
@@ -33,7 +33,7 @@ text{font-family:Verdana,Arial,sans-serif;fill:#e7defb;font-size:17px}
 <rect x="740.0" y="30" width="22" height="4" rx="0" fill="#fa94cf"/>
 <rect x="744.0" y="34" width="14" height="4" rx="0" fill="#fa94cf"/>
 <rect x="748.0" y="38" width="6" height="4" rx="0" fill="#fa94cf"/>
-<text x="558" y="51" class="num">5</text>
+<text x="558" y="51" class="num">6</text>
 <text x="558" y="83" class="">Longest streak (days)</text>
 <rect x="804" y="0" width="256" height="108" rx="14" fill="#19122f"/>
 <rect x="1016.0" y="22" width="6" height="4" rx="0" fill="#ffc574"/>
@@ -45,8 +45,7 @@ text{font-family:Verdana,Arial,sans-serif;fill:#e7defb;font-size:17px}
 <text x="826" y="83" class="">Public repos</text>
 <rect x="0" y="120" width="1060" height="276" rx="14" fill="#140e26"/>
 <text x="26" y="155" class="">LAST 365 DAYS</text>
-<text x="758" y="155" class="">21 Dec 2025  –  20 Dec 2026</text>
-<rect x="74" y="236" width="15" height="15" rx="3" fill="#302449"/>
+<text x="758" y="155" class="">22 Dec 2025  –  21 Dec 2026</text>
 <rect x="74" y="254" width="15" height="15" rx="3" fill="#302449"/>
 <rect x="74" y="272" width="15" height="15" rx="3" fill="#302449"/>
 <rect x="74" y="290" width="15" height="15" rx="3" fill="#302449"/>
@@ -423,6 +422,7 @@ text{font-family:Verdana,Arial,sans-serif;fill:#e7defb;font-size:17px}
 <rect x="992" y="326" width="15" height="15" rx="3" fill="#6344a0"/>
 <rect x="992" y="344" width="15" height="15" rx="3" fill="#60f1de"/>
 <rect x="1010" y="236" width="15" height="15" rx="3" fill="#6344a0"/>
+<rect x="1010" y="254" width="15" height="15" rx="3" fill="#955cde"/>
 <text x="21" y="267" class="">Mon</text>
 <text x="21" y="303" class="">Wed</text>
 <text x="21" y="339" class="">Fri</text>
@@ -436,12 +436,13 @@ text{font-family:Verdana,Arial,sans-serif;fill:#e7defb;font-size:17px}
 <text x="905" y="383" class="">6</text>
 <rect x="941" y="371" width="12" height="12" rx="2" fill="#60f1de"/>
 <text x="957" y="383" class="">9+</text>
-<path class="spark" opacity="0" fill="#fff4af" style="animation-delay:12.659s" transform="translate(729 295)" d="M-2 -9h4v7h7v4H2v7h-4V2h-7v-4h7z"/>
-<path class="spark" opacity="0" fill="#fff4af" style="animation-delay:18.534s" transform="translate(999 277)" d="M-2 -9h4v7h7v4H2v7h-4V2h-7v-4h7z"/>
-<path class="spark" opacity="0" fill="#fff4af" style="animation-delay:19.563s" transform="translate(999 295)" d="M-2 -9h4v7h7v4H2v7h-4V2h-7v-4h7z"/>
-<path class="spark" opacity="0" fill="#fff4af" style="animation-delay:20.591s" transform="translate(999 313)" d="M-2 -9h4v7h7v4H2v7h-4V2h-7v-4h7z"/>
-<path class="spark" opacity="0" fill="#fff4af" style="animation-delay:21.620s" transform="translate(999 331)" d="M-2 -9h4v7h7v4H2v7h-4V2h-7v-4h7z"/>
-<path class="spark" opacity="0" fill="#fff4af" style="animation-delay:22.971s" transform="translate(1017 223)" d="M-2 -9h4v7h7v4H2v7h-4V2h-7v-4h7z"/>
+<path class="spark" opacity="0" fill="#fff4af" style="animation-delay:12.531s" transform="translate(729 295)" d="M-2 -9h4v7h7v4H2v7h-4V2h-7v-4h7z"/>
+<path class="spark" opacity="0" fill="#fff4af" style="animation-delay:18.277s" transform="translate(999 277)" d="M-2 -9h4v7h7v4H2v7h-4V2h-7v-4h7z"/>
+<path class="spark" opacity="0" fill="#fff4af" style="animation-delay:19.177s" transform="translate(999 295)" d="M-2 -9h4v7h7v4H2v7h-4V2h-7v-4h7z"/>
+<path class="spark" opacity="0" fill="#fff4af" style="animation-delay:20.077s" transform="translate(999 313)" d="M-2 -9h4v7h7v4H2v7h-4V2h-7v-4h7z"/>
+<path class="spark" opacity="0" fill="#fff4af" style="animation-delay:20.977s" transform="translate(999 331)" d="M-2 -9h4v7h7v4H2v7h-4V2h-7v-4h7z"/>
+<path class="spark" opacity="0" fill="#fff4af" style="animation-delay:22.200s" transform="translate(1017 223)" d="M-2 -9h4v7h7v4H2v7h-4V2h-7v-4h7z"/>
+<path class="spark" opacity="0" fill="#fff4af" style="animation-delay:23.100s" transform="translate(1017 241)" d="M-2 -9h4v7h7v4H2v7h-4V2h-7v-4h7z"/>
 <g transform="translate(63 169)"><g class="runner"><g transform="translate(6 0) scale(.75)"><g class="sprite">
 <rect x="16" y="0" width="4" height="4" rx="0" fill="#f078ff"/>
 <rect x="20" y="0" width="4" height="4" rx="0" fill="#f078ff"/>
