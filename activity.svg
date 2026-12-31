@@ -45,8 +45,7 @@ text{font-family:Verdana,Arial,sans-serif;fill:#e7defb;font-size:17px}
 <text x="826" y="83" class="">Public repos</text>
 <rect x="0" y="120" width="1060" height="276" rx="14" fill="#140e26"/>
 <text x="26" y="155" class="">LAST 365 DAYS</text>
-<text x="758" y="155" class="">31 Dec 2025  –  30 Dec 2026</text>
-<rect x="74" y="290" width="15" height="15" rx="3" fill="#302449"/>
+<text x="758" y="155" class="">01 Jan 2026  –  31 Dec 2026</text>
 <text x="74" y="222" class="">Jan</text>
 <rect x="74" y="308" width="15" height="15" rx="3" fill="#302449"/>
 <rect x="74" y="326" width="15" height="15" rx="3" fill="#302449"/>
@@ -423,6 +422,7 @@ text{font-family:Verdana,Arial,sans-serif;fill:#e7defb;font-size:17px}
 <rect x="1010" y="254" width="15" height="15" rx="3" fill="#302449"/>
 <rect x="1010" y="272" width="15" height="15" rx="3" fill="#302449"/>
 <rect x="1010" y="290" width="15" height="15" rx="3" fill="#302449"/>
+<rect x="1010" y="308" width="15" height="15" rx="3" fill="#302449"/>
 <text x="21" y="267" class="">Mon</text>
 <text x="21" y="303" class="">Wed</text>
 <text x="21" y="339" class="">Fri</text>
